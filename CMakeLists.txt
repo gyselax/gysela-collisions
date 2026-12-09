@@ -17,7 +17,7 @@ else()
     endif()
 endif()
 
-project("koliop" VERSION 1.1.2 LANGUAGES CXX)
+project("koliop" VERSION 1.1.3 LANGUAGES CXX)
 
 include(CTest)
 
